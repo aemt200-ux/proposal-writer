@@ -29,7 +29,7 @@ You need a Claude plan with skills turned on (on claude.ai that means code execu
 **Claude Code**
 
 ```bash
-git clone https://github.com/aipracticalguides/proposal-writer ~/.claude/skills/proposal-writer
+git clone https://github.com/aemt200-ux/proposal-writer ~/.claude/skills/proposal-writer
 ```
 
 That is the whole install. Restart Claude Code if it was already running.
