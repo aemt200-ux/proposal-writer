@@ -1,6 +1,6 @@
 # proposal-writer
 
-A Claude skill that turns a client brief, call notes, or an email thread into a one-page freelance proposal.
+A free Claude Skill for freelance proposals: paste a client brief, call notes, or an email thread and it writes a one-page proposal you can send.
 
 Claude skills are folders of instructions that Claude loads when your request matches them. This one holds a proposal structure a client can read in three minutes: what they asked for, what they get, options, timeline, what is not included, and the next step.
 
@@ -72,7 +72,7 @@ If the notes are thin, it asks for the missing facts before writing. If the clie
 
 ## The other four skills
 
-This repository is free and is the whole proposal skill. If you want the rest, the paid kit on Gumroad, "Claude Skills for Freelancers: 5 Ready-Made Skills" ($15), has four more skills (invoice chaser, scope check, weekly client update, handover notes) plus a 10-page setup guide on how skills work and how to test one: https://aemt.gumroad.com/l/claude-skills-starter-kit
+This repository is free and is the whole proposal skill. If you want the rest, the paid kit on Gumroad, "Claude Skills for Freelancers: 5 Ready-Made Skills" ($15), has four more skills (invoice chaser, scope check, weekly client update, handover notes) plus a 10-page setup guide on how skills work and how to test one: https://gum.co/u/jtpmxcs9
 
 Nothing here needs the kit, and the kit is not needed to use this skill.
 
