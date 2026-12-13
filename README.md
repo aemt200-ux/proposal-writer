@@ -2,6 +2,9 @@
 
 A free Claude Skill for freelance proposals: paste a client brief, call notes, or an email thread and it writes a one-page proposal you can send.
 
+**[Install it free](#install)** · **[The paid kit, $15](https://gum.co/u/jtpmxcs9)** · **[Every guide in the store](https://aemt.gumroad.com?utm_source=github&utm_medium=referral&utm_campaign=github-readme)**
+
+
 Claude skills are folders of instructions that Claude loads when your request matches them. This one holds a proposal structure a client can read in three minutes: what they asked for, what they get, options, timeline, what is not included, and the next step.
 
 ## What it does
